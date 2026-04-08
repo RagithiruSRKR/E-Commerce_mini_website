@@ -1,0 +1,10 @@
+<html>
+<body>
+<center>
+<a href="login.html"target="contentarea"><u>login</u></a>
+<a href="registration.html"target="contentarea"><u>registration</u></a>
+<a href="catalogue.html"target="contentarea"><u>catalogue</u></a>
+<a href="cart.html"target="contentarea"><u>cart</u></a>
+</center>
+</body>
+</html>

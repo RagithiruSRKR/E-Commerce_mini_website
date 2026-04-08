@@ -1,0 +1,10 @@
+<html>
+<body>
+<form >
+<center>
+USER NAME:<input type="text"value"name"/><br>
+pass:<input type="password"/><br>
+login:<input type="submit"value="login"/><br>
+
+</body>
+</html>
